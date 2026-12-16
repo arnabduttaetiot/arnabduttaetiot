@@ -41,7 +41,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg">
-  <img alt="Four featured EtiotDev projects built at ETIOT: VMS, a multi-tenant Visitor Management SaaS (FastAPI, React, Celery, PostgreSQL, Redis, Kubernetes, Terraform); Asset Pulse, real-time hospital asset tracking over BLE and MQTT (Node.js, TypeScript, Prisma, TimescaleDB, React); Vidyaet, an EdTech ERP for web and mobile (Go, Next.js, Expo, PostgreSQL); and Recon360, a data reconciliation engine (FastAPI, pandas, Celery, SQLAlchemy, PostgreSQL)." src="./assets/projects-light.svg" width="100%">
+  <img alt="Top four EtiotDev projects by commits: 1. Vidyaet, an EdTech ERP for web and mobile, 70 commits (Go, Next.js, Expo, PostgreSQL); 2. Recon360, a data reconciliation engine, 28 commits (FastAPI, pandas, Celery, SQLAlchemy, PostgreSQL); 3. VMS, a multi-tenant Visitor Management SaaS, 10 commits (FastAPI, React, Celery, PostgreSQL, Redis, Kubernetes, Terraform); 4. Asset Pulse, real-time hospital asset tracking over BLE and MQTT, 7 commits (Node.js, TypeScript, Prisma, TimescaleDB, React)." src="./assets/projects-light.svg" width="100%">
 </picture>
 
 > [!NOTE]

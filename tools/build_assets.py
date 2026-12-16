@@ -373,18 +373,23 @@ def services(t):
 
 
 # --------------------------------------------------------------- PROJECTS ---
+PROJECT_COMMITS = {"edu": 70, "recon": 28, "visitor": 10, "pulse": 7}  # commits per repo, from git history
+
+
 def projects(t):
+    ordered = sorted(PROJECTS, key=lambda p: -PROJECT_COMMITS[p[0]])
     cw, ch, gap = 588, 318, 22
     w, h = 1200, 2 * ch + gap + 2
     s = svg_open(w, h, "Featured EtiotDev projects, built at ETIOT",
-                 " ".join(f"{ti}: {d} Highlights: {'; '.join(hl)}. Built with {', '.join(label(x) for x in tech)}."
-                          for _, ti, _, d, hl, tech in PROJECTS))
+                 " ".join(f"#{n + 1} {ti} ({PROJECT_COMMITS[k]} commits): {d} Highlights: {'; '.join(hl)}. "
+                          f"Built with {', '.join(label(x) for x in tech)}."
+                          for n, (k, ti, _, d, hl, tech) in enumerate(sorted(PROJECTS, key=lambda p: -PROJECT_COMMITS[p[0]]))))
     s += CSS + "<defs>\n"
     for key, _, acc, *_ in PROJECTS:
         s += (f'<radialGradient id="p{key}" cx="0" cy="0" r="1"><stop offset="0" stop-color="{t[acc]}" stop-opacity=".16"/>'
               f'<stop offset=".7" stop-color="{t[acc]}" stop-opacity="0"/></radialGradient>\n')
     s += "</defs>\n"
-    for i, (key, title, acc, desc, hl, tech) in enumerate(PROJECTS):
+    for i, (key, title, acc, desc, hl, tech) in enumerate(ordered):
         x = 1 + (i % 2) * (cw + gap)
         y = 1 + (i // 2) * (ch + gap)
         c = t[acc]
@@ -409,7 +414,7 @@ def projects(t):
   <g transform="translate(28 28)"><rect width="46" height="46" rx="12" fill="{c}" fill-opacity=".14" stroke="{c}" stroke-opacity=".35"/>
     <g transform="translate(11 11)" fill="none" stroke="{c}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{LINE_ICONS[key]}</g></g>
   <text x="88" y="50" font-family="{SANS}" font-size="20" font-weight="700" fill="{t["title"]}">{E(title)}</text>
-  <text x="88" y="70" font-family="{MONO}" font-size="12" fill="{c}">0{i + 1} · EtiotDev · built at ETIOT</text>
+  <text x="88" y="70" font-family="{MONO}" font-size="12" fill="{c}">#{i + 1} · {PROJECT_COMMITS[key]} commits · EtiotDev</text>
   <g transform="translate({cw - 50} 34)" fill="none" stroke="{t["sub"]}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g transform="scale(.8)">{LINE_ICONS["lock"]}</g></g>
   <text x="28" y="104" font-family="{SANS}" font-size="14" fill="{t["sub"]}">{E(l1)}</text>
   <text x="28" y="122" font-family="{SANS}" font-size="14" fill="{t["sub"]}">{E(l2)}</text>
