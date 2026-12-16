@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70" aria-hidden="true">
+<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58a6ff"/><stop offset=".55" stop-color="#bc8cff"/><stop offset="1" stop-color="#ff7b72"/></linearGradient></defs>
+<style>
+  .w1 { animation: wv 9s linear infinite; } .w2 { animation: wv 14s linear infinite reverse; }
+  @keyframes wv { to { transform: translateX(-600px); } }
+  @media (prefers-reduced-motion: reduce) { .w1, .w2 { animation: none; } }
+</style>
+<g class="w2" opacity=".25"><path d="M0 28 C75 10 225 46 300 28 C375 10 525 46 600 28 C675 10 825 46 900 28 C975 10 1125 46 1200 28 C1275 10 1425 46 1500 28 C1575 10 1725 46 1800 28 V70 H0 Z" fill="url(#accent)"/></g>
+<g class="w1" opacity=".45"><path d="M0 40 C75 26 225 54 300 40 C375 26 525 54 600 40 C675 26 825 54 900 40 C975 26 1125 54 1200 40 C1275 26 1425 54 1500 40 C1575 26 1725 54 1800 40 V70 H0 Z" fill="url(#accent)"/></g>
+</svg>
