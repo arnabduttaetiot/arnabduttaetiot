@@ -15,7 +15,7 @@ ICONS = json.load(open(os.path.join(ROOT, "tools", "icons.json")))
 # ----------------------------------------------------------------- CONTENT --
 NAME = "Arnab Dutta"
 TAGLINE = "Full-stack engineer · system design · agentic AI · SaaS, IoT & EdTech"
-STATUS = "Building 4 platforms in private"
+STATUS = "Building 4 platforms at ETIOT"
 TYPING = [
     "designing multi-tenant SaaS platforms",
     "building human-in-the-loop AI",
@@ -35,7 +35,7 @@ CODE = [
 ]
 
 STATS = [
-    ("257K+", "lines of code", "across 4 private codebases", "a1"),
+    ("257K+", "lines of code", "across 4 ETIOT codebases", "a1"),
     ("4", "full-stack platforms", "SaaS · IoT · EdTech · Data", "a2"),
     ("3", "core languages", "TypeScript · Python · Go", "a3"),
     ("35+", "technologies", "frontend to infrastructure", "a4"),
@@ -52,25 +52,25 @@ SERVICES = [
 ]
 
 PROJECTS = [
-    ("visitor", "Visitor Management SaaS", "a1",
+    ("visitor", "VMS · Visitor Management SaaS", "a1",
      "Multi-tenant platform for the visitor, contractor & vendor lifecycle across multi-site enterprises.",
      ["FastAPI modular monolith with 15 domain modules",
       "Next.js site, React operator console & offline kiosk PWA",
       "AI advisory (OCR, face match, anomaly scan) with human review"],
      ["fastapi", "react", "celery", "postgresql", "redis", "kubernetes", "terraform"]),
-    ("pulse", "Hospital Asset Tracking", "a4",
+    ("pulse", "Asset Pulse · Hospital IoT Tracking", "a4",
      "Real-time location & health monitoring of hospital equipment using BLE tags and gateways.",
      ["MQTT-over-TLS ingestion into location & health engines",
       "Live operational dashboards over secure WebSockets",
       "PostgreSQL + TimescaleDB time-series storage via Prisma"],
      ["nodedotjs", "typescript", "mqtt", "prisma", "timescale", "react", "vite"]),
-    ("edu", "EdTech ERP — Web & Mobile", "a3",
+    ("edu", "Vidyaet · EdTech ERP, Web & Mobile", "a3",
      "School & college ERP covering academics, attendance, finance, communications and insights.",
      ["Go API (chi + pgx) organised into 12 domain modules",
       "Next.js role-based portals and an Expo mobile app",
       "CI/CD with GitHub Actions, nginx and systemd deploys"],
      ["go", "nextdotjs", "expo", "postgresql", "tailwindcss", "githubactions"]),
-    ("recon", "Data Reconciliation Engine", "a2",
+    ("recon", "Recon360 · Data Reconciliation", "a2",
      "Automated matching of large datasets with scheduling, force-match, carry-forward and rollback.",
      ["Async FastAPI service with Celery & APScheduler jobs",
       "pandas matching over SFTP and Azure Blob data sources",
@@ -376,7 +376,7 @@ def services(t):
 def projects(t):
     cw, ch, gap = 588, 318, 22
     w, h = 1200, 2 * ch + gap + 2
-    s = svg_open(w, h, "Featured projects",
+    s = svg_open(w, h, "Featured EtiotDev projects, built at ETIOT",
                  " ".join(f"{ti}: {d} Highlights: {'; '.join(hl)}. Built with {', '.join(label(x) for x in tech)}."
                           for _, ti, _, d, hl, tech in PROJECTS))
     s += CSS + "<defs>\n"
@@ -409,7 +409,7 @@ def projects(t):
   <g transform="translate(28 28)"><rect width="46" height="46" rx="12" fill="{c}" fill-opacity=".14" stroke="{c}" stroke-opacity=".35"/>
     <g transform="translate(11 11)" fill="none" stroke="{c}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{LINE_ICONS[key]}</g></g>
   <text x="88" y="50" font-family="{SANS}" font-size="20" font-weight="700" fill="{t["title"]}">{E(title)}</text>
-  <text x="88" y="70" font-family="{MONO}" font-size="12" fill="{c}">0{i + 1} · private repository</text>
+  <text x="88" y="70" font-family="{MONO}" font-size="12" fill="{c}">0{i + 1} · EtiotDev · built at ETIOT</text>
   <g transform="translate({cw - 50} 34)" fill="none" stroke="{t["sub"]}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g transform="scale(.8)">{LINE_ICONS["lock"]}</g></g>
   <text x="28" y="104" font-family="{SANS}" font-size="14" fill="{t["sub"]}">{E(l1)}</text>
   <text x="28" y="122" font-family="{SANS}" font-size="14" fill="{t["sub"]}">{E(l2)}</text>
