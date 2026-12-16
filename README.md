@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Arnab Dutta
 
-<!--
-**arnabduttaetiot/arnabduttaetiot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical software across web applications, business systems, and data workflows.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- TypeScript and JavaScript
+- React-based frontends
+- Python
+- Enterprise dashboards and inventory workflows
+- Automation and backend integrations
+
+## Current interests
+
+- Building reliable, maintainable SaaS products
+- Improving developer and operational workflows
+- Turning complex business processes into simple software
+
+## Featured work
+
+My public repository portfolio is being prepared. In the meantime, I am actively developing private projects around enterprise operations, inventory management, and application infrastructure.
+
+## Connect
+
+- GitHub: [@arnabduttaetiot](https://github.com/arnabduttaetiot)
