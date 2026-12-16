@@ -8,7 +8,7 @@
 
 <p>
   <a href="#-at-a-glance"><kbd>&nbsp;📊 At a glance&nbsp;</kbd></a>&nbsp;
-  <a href="#-featured-projects"><kbd>&nbsp;🚀 Projects&nbsp;</kbd></a>&nbsp;
+  <a href="#-featured-projects-at-etiotdev"><kbd>&nbsp;🚀 Projects&nbsp;</kbd></a>&nbsp;
   <a href="#-how-i-design-systems"><kbd>&nbsp;🧩 System design&nbsp;</kbd></a>&nbsp;
   <a href="#-how-i-build-with-ai-agents"><kbd>&nbsp;🤖 Agentic workflow&nbsp;</kbd></a>&nbsp;
   <a href="#-tech-stack"><kbd>&nbsp;🧰 Tech stack&nbsp;</kbd></a>&nbsp;
@@ -36,16 +36,16 @@
   <img alt="Product Engineering: Next.js and React 19 web apps, Expo and React Native mobile apps, offline-first kiosk PWAs. System Design and APIs: modular monoliths with ports and adapters, multi-tenant RBAC, SSO and audit, Go, FastAPI and Node.js services. AI, Data and Real-time: human-in-the-loop AI governance, IoT telemetry over MQTT and WebSockets, data reconciliation pipelines." src="./assets/services-light.svg" width="100%">
 </picture>
 
-## 🚀 Featured projects
+## 🚀 Featured projects at EtiotDev
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg">
-  <img alt="Four featured private projects: a multi-tenant Visitor Management SaaS (FastAPI, React, Celery, PostgreSQL, Redis, Kubernetes, Terraform); real-time Hospital Asset Tracking over BLE and MQTT (Node.js, TypeScript, Prisma, TimescaleDB, React); an EdTech ERP for web and mobile (Go, Next.js, Expo, PostgreSQL); and a Data Reconciliation Engine (FastAPI, pandas, Celery, SQLAlchemy, PostgreSQL)." src="./assets/projects-light.svg" width="100%">
+  <img alt="Four featured EtiotDev projects built at ETIOT: VMS, a multi-tenant Visitor Management SaaS (FastAPI, React, Celery, PostgreSQL, Redis, Kubernetes, Terraform); Asset Pulse, real-time hospital asset tracking over BLE and MQTT (Node.js, TypeScript, Prisma, TimescaleDB, React); Vidyaet, an EdTech ERP for web and mobile (Go, Next.js, Expo, PostgreSQL); and Recon360, a data reconciliation engine (FastAPI, pandas, Celery, SQLAlchemy, PostgreSQL)." src="./assets/projects-light.svg" width="100%">
 </picture>
 
 > [!NOTE]
-> These repositories are **private** because they are client and product work. I'm happy to walk through the architecture, code quality and trade-offs in a call or a live demo.
+> These are products I build at **ETIOT** (EtiotDev). Their repositories are private, but I'm happy to walk through the architecture, code quality and trade-offs in a call or a live demo.
 
 ## 🧩 How I design systems
 

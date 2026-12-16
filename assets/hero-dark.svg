@@ -45,9 +45,9 @@
 </g>
 <rect x=".5" y=".5" width="1199" height="379" rx="18" fill="none" stroke="#30363d"/>
 <g transform="translate(64 54)">
-  <rect width="269" height="32" rx="16" fill="#ffffff" fill-opacity="0.06" stroke="#30363d"/>
+  <rect width="255" height="32" rx="16" fill="#ffffff" fill-opacity="0.06" stroke="#30363d"/>
   <circle class="pulse" cx="18" cy="16" r="4.5" fill="#3fb950"/><circle cx="18" cy="16" r="4.5" fill="#3fb950"/>
-  <text x="32" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#c9d1d9">Building 4 platforms in private</text>
+  <text x="32" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#c9d1d9">Building 4 platforms at ETIOT</text>
 </g>
 <text x="62" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-2" fill="#f0f6fc">Hi, I’m <tspan fill="url(#accent)">Arnab Dutta</tspan><tspan font-weight="400"> 👋</tspan></text>
 <text x="64" y="206" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="24" fill="#8b949e">›</text>
