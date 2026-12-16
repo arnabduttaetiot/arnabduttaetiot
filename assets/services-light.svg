@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" role="img" aria-labelledby="t d">
+<title id="t">What I do</title><desc id="d">Product Engineering: Next.js &amp; React 19 web apps, Expo / React Native mobile apps, Offline-first kiosk PWAs. System Design &amp; APIs: Modular monoliths, ports &amp; adapters, Multi-tenant RBAC, SSO &amp; audit, Go, FastAPI &amp; Node.js services. AI, Data &amp; Real-time: Human-in-the-loop AI governance, IoT telemetry: MQTT &amp; WebSockets, Data reconciliation pipelines.</desc>
+<style>
+  .drift1 { animation: d1 18s ease-in-out infinite alternate; }
+  .drift2 { animation: d2 22s ease-in-out infinite alternate; }
+  .drift3 { animation: d3 26s ease-in-out infinite alternate; }
+  .float  { animation: fl 6s ease-in-out infinite; }
+  .blink  { animation: bl 1s steps(1) infinite; }
+  .pulse  { animation: pu 2s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+  .flow   { stroke-dasharray: 4 7; animation: flow 1.2s linear infinite; }
+  .shimmer { animation: sh 2.4s ease-in-out infinite; }
+  @keyframes d1 { to { transform: translate(-140px, 40px); } }
+  @keyframes d2 { to { transform: translate(160px, -50px); } }
+  @keyframes d3 { to { transform: translate(-90px, -60px); } }
+  @keyframes fl { 50% { transform: translateY(-8px); } }
+  @keyframes bl { 50% { opacity: 0; } }
+  @keyframes pu { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(3.2); opacity: 0; } }
+  @keyframes flow { to { stroke-dashoffset: -22; } }
+  @keyframes sh { from { transform: translateX(-110px); } to { transform: translateX(250px); } }
+  .static { display: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .drift1, .drift2, .drift3, .float, .blink, .pulse, .flow, .shimmer { animation: none !important; }
+    .typing { display: none; } .static { display: inline; }
+  }
+</style>
+<defs>
+<linearGradient id="gweb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0969da" stop-opacity=".13"/><stop offset=".6" stop-color="#0969da" stop-opacity="0"/></linearGradient>
+<linearGradient id="gsystems" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8250df" stop-opacity=".13"/><stop offset=".6" stop-color="#8250df" stop-opacity="0"/></linearGradient>
+<linearGradient id="gdata" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a7f37" stop-opacity=".13"/><stop offset=".6" stop-color="#1a7f37" stop-opacity="0"/></linearGradient>
+</defs>
+<g class="rise" style="animation-delay:0.00s"><g transform="translate(1 1)">
+  <rect width="384" height="288" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+  <rect width="384" height="288" rx="16" fill="url(#gweb)"/>
+  <rect x="30" y="0" width="56" height="3" rx="1.5" fill="#0969da"/>
+  <g transform="translate(30 32)"><rect width="52" height="52" rx="13" fill="#0969da" fill-opacity=".14" stroke="#0969da" stroke-opacity=".35"/>
+    <g transform="translate(14 14)" fill="none" stroke="#0969da" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20"/><path d="M9 13.5l-2 1.75L9 17M15 13.5l2 1.75L15 17"/></g></g>
+  <text x="30" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2328">Product Engineering</text>
+  <text x="354" y="64" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#59636e">01</text>
+  <g transform="translate(30 166)"><circle cx="7" cy="-5" r="9" fill="#0969da" fill-opacity=".14"/><path d="M3.5 -5l2.5 2.5 5-5" fill="none" stroke="#0969da" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="26" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" fill="#31373d">Next.js &amp; React 19 web apps</text></g><g transform="translate(30 198)"><circle cx="7" cy="-5" r="9" fill="#0969da" fill-opacity=".14"/><path d="M3.5 -5l2.5 2.5 5-5" fill="none" stroke="#0969da" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="26" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" fill="#31373d">Expo / React Native mobile apps</text></g><g transform="translate(30 230)"><circle cx="7" cy="-5" r="9" fill="#0969da" fill-opacity=".14"/><path d="M3.5 -5l2.5 2.5 5-5" fill="none" stroke="#0969da" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="26" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" fill="#31373d">Offline-first kiosk PWAs</text></g>
+</g></g>
+<g class="rise" style="animation-delay:0.15s"><g transform="translate(407 1)">
+  <rect width="384" height="288" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+  <rect width="384" height="288" rx="16" fill="url(#gsystems)"/>
+  <rect x="30" y="0" width="56" height="3" rx="1.5" fill="#8250df"/>
+  <g transform="translate(30 32)"><rect width="52" height="52" rx="13" fill="#8250df" fill-opacity=".14" stroke="#8250df" stroke-opacity=".35"/>
+    <g transform="translate(14 14)" fill="none" stroke="#8250df" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></g></g>
+  <text x="30" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2328">System Design &amp; APIs</text>
+  <text x="354" y="64" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#59636e">02</text>
+  <g transform="translate(30 166)"><circle cx="7" cy="-5" r="9" fill="#8250df" fill-opacity=".14"/><path d="M3.5 -5l2.5 2.5 5-5" fill="none" stroke="#8250df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="26" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" fill="#31373d">Modular monoliths, ports &amp; adapters</text></g><g transform="translate(30 198)"><circle cx="7" cy="-5" r="9" fill="#8250df" fill-opacity=".14"/><path d="M3.5 -5l2.5 2.5 5-5" fill="none" stroke="#8250df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="26" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" fill="#31373d">Multi-tenant RBAC, SSO &amp; audit</text></g><g transform="translate(30 230)"><circle cx="7" cy="-5" r="9" fill="#8250df" fill-opacity=".14"/><path d="M3.5 -5l2.5 2.5 5-5" fill="none" stroke="#8250df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="26" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" fill="#31373d">Go, FastAPI &amp; Node.js services</text></g>
+</g></g>
+<g class="rise" style="animation-delay:0.30s"><g transform="translate(813 1)">
+  <rect width="384" height="288" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+  <rect width="384" height="288" rx="16" fill="url(#gdata)"/>
+  <rect x="30" y="0" width="56" height="3" rx="1.5" fill="#1a7f37"/>
+  <g transform="translate(30 32)"><rect width="52" height="52" rx="13" fill="#1a7f37" fill-opacity=".14" stroke="#1a7f37" stroke-opacity=".35"/>
+    <g transform="translate(14 14)" fill="none" stroke="#1a7f37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 5.6L20 10l-5.6 2.4L12 18l-2.4-5.6L4 10l5.6-2.4z"/><path d="M19 17l.9 2.1L22 20l-2.1.9L19 23l-.9-2.1L16 20l2.1-.9z"/></g></g>
+  <text x="30" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2328">AI, Data &amp; Real-time</text>
+  <text x="354" y="64" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#59636e">03</text>
+  <g transform="translate(30 166)"><circle cx="7" cy="-5" r="9" fill="#1a7f37" fill-opacity=".14"/><path d="M3.5 -5l2.5 2.5 5-5" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="26" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" fill="#31373d">Human-in-the-loop AI governance</text></g><g transform="translate(30 198)"><circle cx="7" cy="-5" r="9" fill="#1a7f37" fill-opacity=".14"/><path d="M3.5 -5l2.5 2.5 5-5" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="26" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" fill="#31373d">IoT telemetry: MQTT &amp; WebSockets</text></g><g transform="translate(30 230)"><circle cx="7" cy="-5" r="9" fill="#1a7f37" fill-opacity=".14"/><path d="M3.5 -5l2.5 2.5 5-5" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="26" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" fill="#31373d">Data reconciliation pipelines</text></g>
+</g></g>
+</svg>

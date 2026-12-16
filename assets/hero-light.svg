@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="t d">
+<title id="t">Hi, I'm Arnab Dutta</title><desc id="d">Full-stack engineer · system design · agentic AI · SaaS, IoT &amp; EdTech. Currently: designing multi-tenant SaaS platforms; building human-in-the-loop AI; streaming IoT telemetry in real time; shipping Go, Python &amp; TypeScript; engineering alongside AI agents.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f4f7fc"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0969da"/><stop offset=".55" stop-color="#8250df"/><stop offset="1" stop-color="#cf222e"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#0d1117" stroke-opacity="0.05"/></pattern>
+  <radialGradient id="fadeR" cx=".8" cy=".3" r=".75"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="gridMask"><rect width="1200" height="380" fill="url(#fadeR)"/></mask>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+  <filter id="soft" x="-20%" y="-20%" width="140%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+  <clipPath id="frame"><rect x="1" y="1" width="1198" height="378" rx="18"/></clipPath>
+</defs>
+<style>
+  .drift1 { animation: d1 18s ease-in-out infinite alternate; }
+  .drift2 { animation: d2 22s ease-in-out infinite alternate; }
+  .drift3 { animation: d3 26s ease-in-out infinite alternate; }
+  .float  { animation: fl 6s ease-in-out infinite; }
+  .blink  { animation: bl 1s steps(1) infinite; }
+  .pulse  { animation: pu 2s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+  .flow   { stroke-dasharray: 4 7; animation: flow 1.2s linear infinite; }
+  .shimmer { animation: sh 2.4s ease-in-out infinite; }
+  @keyframes d1 { to { transform: translate(-140px, 40px); } }
+  @keyframes d2 { to { transform: translate(160px, -50px); } }
+  @keyframes d3 { to { transform: translate(-90px, -60px); } }
+  @keyframes fl { 50% { transform: translateY(-8px); } }
+  @keyframes bl { 50% { opacity: 0; } }
+  @keyframes pu { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(3.2); opacity: 0; } }
+  @keyframes flow { to { stroke-dashoffset: -22; } }
+  @keyframes sh { from { transform: translateX(-110px); } to { transform: translateX(250px); } }
+  .static { display: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .drift1, .drift2, .drift3, .float, .blink, .pulse, .flow, .shimmer { animation: none !important; }
+    .typing { display: none; } .static { display: inline; }
+  }
+</style>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="380" fill="url(#bg)"/>
+  <rect width="1200" height="380" fill="url(#grid)" mask="url(#gridMask)"/>
+  <g filter="url(#blur)" opacity="0.35">
+    <g class="drift1"><circle cx="936" cy="57" r="160" fill="#8250df"/></g>
+    <g class="drift2"><circle cx="660" cy="380" r="144" fill="#0969da"/></g>
+    <g class="drift3"><circle cx="1176" cy="342" r="114" fill="#cf222e" opacity=".6"/></g>
+  </g>
+  <rect width="1200" height="3" fill="url(#accent)"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="379" rx="18" fill="none" stroke="#d0d7de"/>
+<g transform="translate(64 54)">
+  <rect width="269" height="32" rx="16" fill="#ffffff" fill-opacity="1" stroke="#d0d7de"/>
+  <circle class="pulse" cx="18" cy="16" r="4.5" fill="#1a7f37"/><circle cx="18" cy="16" r="4.5" fill="#1a7f37"/>
+  <text x="32" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#31373d">Building 4 platforms in private</text>
+</g>
+<text x="62" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-2" fill="#1f2328">Hi, I’m <tspan fill="url(#accent)">Arnab Dutta</tspan><tspan font-weight="400"> 👋</tspan></text>
+<text x="64" y="206" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="24" fill="#59636e">›</text>
+<g class="typing" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="24">
+  <clipPath id="tc0"><rect x="92" y="182" height="36.0" width="0">
+    <animate attributeName="width" dur="25.27s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.00000;0.00237;0.00475;0.00712;0.00950;0.01187;0.01425;0.01662;0.01899;0.02137;0.02374;0.02612;0.02849;0.03087;0.03324;0.03562;0.03799;0.04036;0.04274;0.04511;0.04749;0.04986;0.05224;0.05461;0.05698;0.05936;0.06173;0.06411;0.06648;0.06886;0.07123;0.07361;0.07598;0.07835;0.08073;0.08310;0.08548;0.08785;0.16019;0.16130;0.16241;0.16351;0.16462;0.16573;0.16684;0.16795;0.16905;0.17016;0.17127;0.17238;0.17349;0.17459;0.17570;0.17681;0.17792;0.17903;0.18013;0.18124;0.18235;0.18346;0.18457;0.18567;0.18678;0.18789;0.18900;0.19011;0.19121;0.19232;0.19343;0.19454;0.19565;0.19676;0.19786;0.19897;0.20008;1.00000" values="0.0;14.4;28.8;43.2;57.6;72.0;86.4;100.8;115.2;129.6;144.0;158.4;172.8;187.2;201.6;216.0;230.4;244.8;259.2;273.6;288.0;302.4;316.8;331.2;345.6;360.0;374.4;388.8;403.2;417.6;432.0;446.4;460.8;475.2;489.6;504.0;518.4;532.8;518.4;504.0;489.6;475.2;460.8;446.4;432.0;417.6;403.2;388.8;374.4;360.0;345.6;331.2;316.8;302.4;288.0;273.6;259.2;244.8;230.4;216.0;201.6;187.2;172.8;158.4;144.0;129.6;115.2;100.8;86.4;72.0;57.6;43.2;28.8;14.4;0.0;0.0"/></rect></clipPath>
+  <text x="92" y="206" textLength="532.8" lengthAdjust="spacing" fill="url(#accent)" clip-path="url(#tc0)" xml:space="preserve">designing multi-tenant SaaS platforms</text>
+  <rect y="186.3" width="12" height="24.5" rx="2" fill="#0969da" opacity="0" x="92">
+    <animate attributeName="x" dur="25.27s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.00000;0.00237;0.00475;0.00712;0.00950;0.01187;0.01425;0.01662;0.01899;0.02137;0.02374;0.02612;0.02849;0.03087;0.03324;0.03562;0.03799;0.04036;0.04274;0.04511;0.04749;0.04986;0.05224;0.05461;0.05698;0.05936;0.06173;0.06411;0.06648;0.06886;0.07123;0.07361;0.07598;0.07835;0.08073;0.08310;0.08548;0.08785;0.16019;0.16130;0.16241;0.16351;0.16462;0.16573;0.16684;0.16795;0.16905;0.17016;0.17127;0.17238;0.17349;0.17459;0.17570;0.17681;0.17792;0.17903;0.18013;0.18124;0.18235;0.18346;0.18457;0.18567;0.18678;0.18789;0.18900;0.19011;0.19121;0.19232;0.19343;0.19454;0.19565;0.19676;0.19786;0.19897;0.20008;1.00000" values="92.0;106.4;120.8;135.2;149.6;164.0;178.4;192.8;207.2;221.6;236.0;250.4;264.8;279.2;293.6;308.0;322.4;336.8;351.2;365.6;380.0;394.4;408.8;423.2;437.6;452.0;466.4;480.8;495.2;509.6;524.0;538.4;552.8;567.2;581.6;596.0;610.4;624.8;610.4;596.0;581.6;567.2;552.8;538.4;524.0;509.6;495.2;480.8;466.4;452.0;437.6;423.2;408.8;394.4;380.0;365.6;351.2;336.8;322.4;308.0;293.6;279.2;264.8;250.4;236.0;221.6;207.2;192.8;178.4;164.0;149.6;135.2;120.8;106.4;92.0;92.0"/>
+    <animate attributeName="opacity" dur="25.27s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.21393;1" values="1;0;0"/>
+  </rect>
+  <clipPath id="tc1"><rect x="92" y="182" height="36.0" width="0">
+    <animate attributeName="width" dur="25.27s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.00000;0.21630;0.21868;0.22105;0.22343;0.22580;0.22818;0.23055;0.23292;0.23530;0.23767;0.24005;0.24242;0.24480;0.24717;0.24954;0.25192;0.25429;0.25667;0.25904;0.26142;0.26379;0.26617;0.26854;0.27091;0.27329;0.27566;0.27804;0.28041;0.28279;0.35512;0.35623;0.35734;0.35845;0.35956;0.36066;0.36177;0.36288;0.36399;0.36510;0.36620;0.36731;0.36842;0.36953;0.37064;0.37175;0.37285;0.37396;0.37507;0.37618;0.37729;0.37839;0.37950;0.38061;0.38172;0.38283;0.38393;0.38504;0.38615;1.00000" values="0.0;14.4;28.8;43.2;57.6;72.0;86.4;100.8;115.2;129.6;144.0;158.4;172.8;187.2;201.6;216.0;230.4;244.8;259.2;273.6;288.0;302.4;316.8;331.2;345.6;360.0;374.4;388.8;403.2;417.6;403.2;388.8;374.4;360.0;345.6;331.2;316.8;302.4;288.0;273.6;259.2;244.8;230.4;216.0;201.6;187.2;172.8;158.4;144.0;129.6;115.2;100.8;86.4;72.0;57.6;43.2;28.8;14.4;0.0;0.0"/></rect></clipPath>
+  <text x="92" y="206" textLength="417.6" lengthAdjust="spacing" fill="url(#accent)" clip-path="url(#tc1)" xml:space="preserve">building human-in-the-loop AI</text>
+  <rect y="186.3" width="12" height="24.5" rx="2" fill="#0969da" opacity="0" x="92">
+    <animate attributeName="x" dur="25.27s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.00000;0.21630;0.21868;0.22105;0.22343;0.22580;0.22818;0.23055;0.23292;0.23530;0.23767;0.24005;0.24242;0.24480;0.24717;0.24954;0.25192;0.25429;0.25667;0.25904;0.26142;0.26379;0.26617;0.26854;0.27091;0.27329;0.27566;0.27804;0.28041;0.28279;0.35512;0.35623;0.35734;0.35845;0.35956;0.36066;0.36177;0.36288;0.36399;0.36510;0.36620;0.36731;0.36842;0.36953;0.37064;0.37175;0.37285;0.37396;0.37507;0.37618;0.37729;0.37839;0.37950;0.38061;0.38172;0.38283;0.38393;0.38504;0.38615;1.00000" values="92.0;106.4;120.8;135.2;149.6;164.0;178.4;192.8;207.2;221.6;236.0;250.4;264.8;279.2;293.6;308.0;322.4;336.8;351.2;365.6;380.0;394.4;408.8;423.2;437.6;452.0;466.4;480.8;495.2;509.6;495.2;480.8;466.4;452.0;437.6;423.2;408.8;394.4;380.0;365.6;351.2;336.8;322.4;308.0;293.6;279.2;264.8;250.4;236.0;221.6;207.2;192.8;178.4;164.0;149.6;135.2;120.8;106.4;92.0;92.0"/>
+    <animate attributeName="opacity" dur="25.27s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.21393;0.40000;1" values="0;1;0;0"/>
+  </rect>
+  <clipPath id="tc2"><rect x="92" y="182" height="36.0" width="0">
+    <animate attributeName="width" dur="25.27s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.00000;0.40237;0.40475;0.40712;0.40950;0.41187;0.41425;0.41662;0.41899;0.42137;0.42374;0.42612;0.42849;0.43087;0.43324;0.43562;0.43799;0.44036;0.44274;0.44511;0.44749;0.44986;0.45224;0.45461;0.45698;0.45936;0.46173;0.46411;0.46648;0.46886;0.47123;0.47361;0.47598;0.47835;0.48073;0.48310;0.48548;0.55782;0.55892;0.56003;0.56114;0.56225;0.56336;0.56446;0.56557;0.56668;0.56779;0.56890;0.57000;0.57111;0.57222;0.57333;0.57444;0.57554;0.57665;0.57776;0.57887;0.57998;0.58108;0.58219;0.58330;0.58441;0.58552;0.58662;0.58773;0.58884;0.58995;0.59106;0.59216;0.59327;0.59438;0.59549;0.59660;1.00000" values="0.0;14.4;28.8;43.2;57.6;72.0;86.4;100.8;115.2;129.6;144.0;158.4;172.8;187.2;201.6;216.0;230.4;244.8;259.2;273.6;288.0;302.4;316.8;331.2;345.6;360.0;374.4;388.8;403.2;417.6;432.0;446.4;460.8;475.2;489.6;504.0;518.4;504.0;489.6;475.2;460.8;446.4;432.0;417.6;403.2;388.8;374.4;360.0;345.6;331.2;316.8;302.4;288.0;273.6;259.2;244.8;230.4;216.0;201.6;187.2;172.8;158.4;144.0;129.6;115.2;100.8;86.4;72.0;57.6;43.2;28.8;14.4;0.0;0.0"/></rect></clipPath>
+  <text x="92" y="206" textLength="518.4" lengthAdjust="spacing" fill="url(#accent)" clip-path="url(#tc2)" xml:space="preserve">streaming IoT telemetry in real time</text>
+  <rect y="186.3" width="12" height="24.5" rx="2" fill="#0969da" opacity="0" x="92">
+    <animate attributeName="x" dur="25.27s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.00000;0.40237;0.40475;0.40712;0.40950;0.41187;0.41425;0.41662;0.41899;0.42137;0.42374;0.42612;0.42849;0.43087;0.43324;0.43562;0.43799;0.44036;0.44274;0.44511;0.44749;0.44986;0.45224;0.45461;0.45698;0.45936;0.46173;0.46411;0.46648;0.46886;0.47123;0.47361;0.47598;0.47835;0.48073;0.48310;0.48548;0.55782;0.55892;0.56003;0.56114;0.56225;0.56336;0.56446;0.56557;0.56668;0.56779;0.56890;0.57000;0.57111;0.57222;0.57333;0.57444;0.57554;0.57665;0.57776;0.57887;0.57998;0.58108;0.58219;0.58330;0.58441;0.58552;0.58662;0.58773;0.58884;0.58995;0.59106;0.59216;0.59327;0.59438;0.59549;0.59660;1.00000" values="92.0;106.4;120.8;135.2;149.6;164.0;178.4;192.8;207.2;221.6;236.0;250.4;264.8;279.2;293.6;308.0;322.4;336.8;351.2;365.6;380.0;394.4;408.8;423.2;437.6;452.0;466.4;480.8;495.2;509.6;524.0;538.4;552.8;567.2;581.6;596.0;610.4;596.0;581.6;567.2;552.8;538.4;524.0;509.6;495.2;480.8;466.4;452.0;437.6;423.2;408.8;394.4;380.0;365.6;351.2;336.8;322.4;308.0;293.6;279.2;264.8;250.4;236.0;221.6;207.2;192.8;178.4;164.0;149.6;135.2;120.8;106.4;92.0;92.0"/>
+    <animate attributeName="opacity" dur="25.27s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.40000;0.61045;1" values="0;1;0;0"/>
+  </rect>
+  <clipPath id="tc3"><rect x="92" y="182" height="36.0" width="0">
+    <animate attributeName="width" dur="25.27s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.00000;0.61282;0.61520;0.61757;0.61994;0.62232;0.62469;0.62707;0.62944;0.63182;0.63419;0.63657;0.63894;0.64131;0.64369;0.64606;0.64844;0.65081;0.65319;0.65556;0.65793;0.66031;0.66268;0.66506;0.66743;0.66981;0.67218;0.67455;0.67693;0.67930;0.68168;0.68405;0.68643;0.75877;0.75987;0.76098;0.76209;0.76320;0.76431;0.76541;0.76652;0.76763;0.76874;0.76985;0.77095;0.77206;0.77317;0.77428;0.77539;0.77649;0.77760;0.77871;0.77982;0.78093;0.78203;0.78314;0.78425;0.78536;0.78647;0.78757;0.78868;0.78979;0.79090;0.79201;0.79311;1.00000" values="0.0;14.4;28.8;43.2;57.6;72.0;86.4;100.8;115.2;129.6;144.0;158.4;172.8;187.2;201.6;216.0;230.4;244.8;259.2;273.6;288.0;302.4;316.8;331.2;345.6;360.0;374.4;388.8;403.2;417.6;432.0;446.4;460.8;446.4;432.0;417.6;403.2;388.8;374.4;360.0;345.6;331.2;316.8;302.4;288.0;273.6;259.2;244.8;230.4;216.0;201.6;187.2;172.8;158.4;144.0;129.6;115.2;100.8;86.4;72.0;57.6;43.2;28.8;14.4;0.0;0.0"/></rect></clipPath>
+  <text x="92" y="206" textLength="460.8" lengthAdjust="spacing" fill="url(#accent)" clip-path="url(#tc3)" xml:space="preserve">shipping Go, Python &amp; TypeScript</text>
+  <rect y="186.3" width="12" height="24.5" rx="2" fill="#0969da" opacity="0" x="92">
+    <animate attributeName="x" dur="25.27s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.00000;0.61282;0.61520;0.61757;0.61994;0.62232;0.62469;0.62707;0.62944;0.63182;0.63419;0.63657;0.63894;0.64131;0.64369;0.64606;0.64844;0.65081;0.65319;0.65556;0.65793;0.66031;0.66268;0.66506;0.66743;0.66981;0.67218;0.67455;0.67693;0.67930;0.68168;0.68405;0.68643;0.75877;0.75987;0.76098;0.76209;0.76320;0.76431;0.76541;0.76652;0.76763;0.76874;0.76985;0.77095;0.77206;0.77317;0.77428;0.77539;0.77649;0.77760;0.77871;0.77982;0.78093;0.78203;0.78314;0.78425;0.78536;0.78647;0.78757;0.78868;0.78979;0.79090;0.79201;0.79311;1.00000" values="92.0;106.4;120.8;135.2;149.6;164.0;178.4;192.8;207.2;221.6;236.0;250.4;264.8;279.2;293.6;308.0;322.4;336.8;351.2;365.6;380.0;394.4;408.8;423.2;437.6;452.0;466.4;480.8;495.2;509.6;524.0;538.4;552.8;538.4;524.0;509.6;495.2;480.8;466.4;452.0;437.6;423.2;408.8;394.4;380.0;365.6;351.2;336.8;322.4;308.0;293.6;279.2;264.8;250.4;236.0;221.6;207.2;192.8;178.4;164.0;149.6;135.2;120.8;106.4;92.0;92.0"/>
+    <animate attributeName="opacity" dur="25.27s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.61045;0.80696;1" values="0;1;0;0"/>
+  </rect>
+  <clipPath id="tc4"><rect x="92" y="182" height="36.0" width="0">
+    <animate attributeName="width" dur="25.27s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.00000;0.80934;0.81171;0.81409;0.81646;0.81884;0.82121;0.82359;0.82596;0.82833;0.83071;0.83308;0.83546;0.83783;0.84021;0.84258;0.84495;0.84733;0.84970;0.85208;0.85445;0.85683;0.85920;0.86157;0.86395;0.86632;0.86870;0.87107;0.87345;0.87582;0.87820;0.88057;0.95291;0.95402;0.95512;0.95623;0.95734;0.95845;0.95956;0.96066;0.96177;0.96288;0.96399;0.96510;0.96620;0.96731;0.96842;0.96953;0.97064;0.97175;0.97285;0.97396;0.97507;0.97618;0.97729;0.97839;0.97950;0.98061;0.98172;0.98283;0.98393;0.98504;0.98615;1.00000" values="0.0;14.4;28.8;43.2;57.6;72.0;86.4;100.8;115.2;129.6;144.0;158.4;172.8;187.2;201.6;216.0;230.4;244.8;259.2;273.6;288.0;302.4;316.8;331.2;345.6;360.0;374.4;388.8;403.2;417.6;432.0;446.4;432.0;417.6;403.2;388.8;374.4;360.0;345.6;331.2;316.8;302.4;288.0;273.6;259.2;244.8;230.4;216.0;201.6;187.2;172.8;158.4;144.0;129.6;115.2;100.8;86.4;72.0;57.6;43.2;28.8;14.4;0.0;0.0"/></rect></clipPath>
+  <text x="92" y="206" textLength="446.4" lengthAdjust="spacing" fill="url(#accent)" clip-path="url(#tc4)" xml:space="preserve">engineering alongside AI agents</text>
+  <rect y="186.3" width="12" height="24.5" rx="2" fill="#0969da" opacity="0" x="92">
+    <animate attributeName="x" dur="25.27s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.00000;0.80934;0.81171;0.81409;0.81646;0.81884;0.82121;0.82359;0.82596;0.82833;0.83071;0.83308;0.83546;0.83783;0.84021;0.84258;0.84495;0.84733;0.84970;0.85208;0.85445;0.85683;0.85920;0.86157;0.86395;0.86632;0.86870;0.87107;0.87345;0.87582;0.87820;0.88057;0.95291;0.95402;0.95512;0.95623;0.95734;0.95845;0.95956;0.96066;0.96177;0.96288;0.96399;0.96510;0.96620;0.96731;0.96842;0.96953;0.97064;0.97175;0.97285;0.97396;0.97507;0.97618;0.97729;0.97839;0.97950;0.98061;0.98172;0.98283;0.98393;0.98504;0.98615;1.00000" values="92.0;106.4;120.8;135.2;149.6;164.0;178.4;192.8;207.2;221.6;236.0;250.4;264.8;279.2;293.6;308.0;322.4;336.8;351.2;365.6;380.0;394.4;408.8;423.2;437.6;452.0;466.4;480.8;495.2;509.6;524.0;538.4;524.0;509.6;495.2;480.8;466.4;452.0;437.6;423.2;408.8;394.4;380.0;365.6;351.2;336.8;322.4;308.0;293.6;279.2;264.8;250.4;236.0;221.6;207.2;192.8;178.4;164.0;149.6;135.2;120.8;106.4;92.0;92.0"/>
+    <animate attributeName="opacity" dur="25.27s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.80696;1.00000;1" values="0;1;0;0"/>
+  </rect>
+</g>
+<text class="static" x="92" y="206" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="24" fill="url(#accent)">designing multi-tenant SaaS platforms</text>
+<text x="64" y="254" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" fill="#59636e">Full-stack engineer · system design · agentic AI · SaaS, IoT &amp; EdTech</text>
+<g transform="translate(64.0 286.0)"><rect width="108" height="34" rx="17.0" fill="#ffffff" fill-opacity="1" stroke="#d0d7de"/><circle cx="15" cy="17.0" r="4" fill="#0969da"/><text x="27" y="22.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#31373d">TypeScript</text></g>
+<g transform="translate(182.4 286.0)"><rect width="77" height="34" rx="17.0" fill="#ffffff" fill-opacity="1" stroke="#d0d7de"/><circle cx="15" cy="17.0" r="4" fill="#1a7f37"/><text x="27" y="22.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#31373d">Python</text></g>
+<g transform="translate(269.4 286.0)"><rect width="46" height="34" rx="17.0" fill="#ffffff" fill-opacity="1" stroke="#d0d7de"/><circle cx="15" cy="17.0" r="4" fill="#0a7ea4"/><text x="27" y="22.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#31373d">Go</text></g>
+<g transform="translate(325.1 286.0)"><rect width="132" height="34" rx="17.0" fill="#ffffff" fill-opacity="1" stroke="#d0d7de"/><circle cx="15" cy="17.0" r="4" fill="#8250df"/><text x="27" y="22.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#31373d">System Design</text></g>
+<g transform="translate(467.0 286.0)"><rect width="108" height="34" rx="17.0" fill="#ffffff" fill-opacity="1" stroke="#d0d7de"/><circle cx="15" cy="17.0" r="4" fill="#cf222e"/><text x="27" y="22.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#31373d">Agentic AI</text></g>
+<g transform="translate(842 64)"><g class="float">
+  <rect x="6" y="14" width="296" height="250" rx="14" fill="#000" opacity=".22" filter="url(#soft)"/>
+  <rect width="296" height="252" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+  <circle cx="22" cy="21" r="5.5" fill="#ff5f57"/><circle cx="41" cy="21" r="5.5" fill="#febc2e"/><circle cx="60" cy="21" r="5.5" fill="#28c840"/>
+  <text x="148" y="25.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#59636e">arnab.ts</text>
+  <line x1="0" y1="42" x2="296" y2="42" stroke="#d0d7de"/>
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5">
+<text x="20" y="76" xml:space="preserve"><tspan fill="#8250df">const </tspan><tspan fill="#1f2328">arnab</tspan><tspan fill="#59636e"> = {</tspan></text>
+<text x="20" y="100" xml:space="preserve"><tspan fill="#0969da">  langs</tspan><tspan fill="#59636e">: [</tspan><tspan fill="#1a7f37">&quot;TS&quot;</tspan><tspan fill="#59636e">, </tspan><tspan fill="#1a7f37">&quot;Py&quot;</tspan><tspan fill="#59636e">, </tspan><tspan fill="#1a7f37">&quot;Go&quot;</tspan><tspan fill="#59636e">],</tspan></text>
+<text x="20" y="124" xml:space="preserve"><tspan fill="#0969da">  builds</tspan><tspan fill="#59636e">: </tspan><tspan fill="#1a7f37">&quot;SaaS·IoT·EdTech&quot;</tspan><tspan fill="#59636e">,</tspan></text>
+<text x="20" y="148" xml:space="preserve"><tspan fill="#0969da">  designs</tspan><tspan fill="#59636e">: </tspan><tspan fill="#1a7f37">&quot;systems&quot;</tspan><tspan fill="#59636e">,</tspan></text>
+<text x="20" y="172" xml:space="preserve"><tspan fill="#0969da">  pairsWith</tspan><tspan fill="#59636e">: </tspan><tspan fill="#1a7f37">&quot;AI agents&quot;</tspan><tspan fill="#59636e">,</tspan></text>
+<text x="20" y="196" xml:space="preserve"><tspan fill="#0969da">  ships</tspan><tspan fill="#59636e">: </tspan><tspan fill="#cf222e">true</tspan></text>
+<text x="20" y="220" xml:space="preserve"><tspan fill="#59636e">};</tspan></text>
+  </g>
+  <rect class="blink" x="42" y="207" width="8" height="16" fill="#0969da"/>
+</g></g>
+</svg>
